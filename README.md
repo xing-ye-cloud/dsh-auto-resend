@@ -42,7 +42,6 @@ dsh plugin add github:xing-ye-cloud/dsh-auto-resend
 
 - 网络全断时重发也会失败，最多试 `maxAttempts` 次
 - 只在 DSH 0.2.2 系列上验证过
-- 没有独立 UI 面板
 
 ## 开发
 

@@ -42,7 +42,6 @@ Edit it in Settings → Plugins → Auto resend; the form is generated from the 
 
 - If the network is fully down the resend fails too, up to `maxAttempts`
 - Verified on the DSH 0.2.2 series only
-- No standalone UI panel
 
 ## Development
 
