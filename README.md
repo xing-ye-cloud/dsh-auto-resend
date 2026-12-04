@@ -19,8 +19,6 @@ DSH 自带的 `llm-retry` 在请求层重试 5 次，全失败就把回合判死
 dsh plugin add github:xing-ye-cloud/dsh-auto-resend
 ```
 
-本地目录：`dsh plugin add link:D:/Tools/plugins/dsh-auto-resend`
-
 ## 配置
 
 装完在「设置 → 插件 → 自动重发」里改，参数表单是自动生成的。

@@ -19,8 +19,6 @@ marked as failed. This plugin picks it up from there: waits a few seconds, then 
 dsh plugin add github:xing-ye-cloud/dsh-auto-resend
 ```
 
-Local directory: `dsh plugin add link:D:/Tools/plugins/dsh-auto-resend`
-
 ## Configuration
 
 Edit it in Settings → Plugins → Auto resend; the form is generated from the schema.
