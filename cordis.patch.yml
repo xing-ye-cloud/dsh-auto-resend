@@ -1,6 +1,6 @@
 - insert:
     - id: auto-resend
-      name: '@local/dsh-auto-resend'
+      name: dsh-auto-resend
       config:
         enabled: true
         maxAttempts: 3
