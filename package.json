@@ -1,6 +1,6 @@
 {
   "name": "dsh-auto-resend",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "DSH 插件：模型请求失败后自动重发。当内置 llm-retry 的网络重试全部失败、回合被标记为失败时，在回合层注入一条继续指令重新发起请求；带每会话次数上限与冷却，防止死循环。DSH plugin: re-send the request after a failed turn, with per-session caps and cooldown.",
   "type": "module",
   "main": "index.js",
