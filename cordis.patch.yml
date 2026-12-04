@@ -1,0 +1,8 @@
+- insert:
+    - id: auto-resend
+      name: '@local/dsh-auto-resend'
+      config:
+        enabled: true
+        maxAttempts: 3
+        delayMs: 3000
+        cooldownMs: 15000

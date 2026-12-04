@@ -1,0 +1,63 @@
+{
+  "name": "dsh-auto-resend",
+  "version": "0.1.0",
+  "description": "DSH 插件：模型请求失败后自动重发。当内置 llm-retry 的网络重试全部失败、回合被标记为失败时，在回合层注入一条继续指令重新发起请求；带每会话次数上限与冷却，防止死循环。DSH plugin: re-send the request after a failed turn, with per-session caps and cooldown.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "icon": "icon.svg",
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "README.en.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "cordis",
+    "auto-retry",
+    "reliability"
+  ],
+  "homepage": "https://github.com/xing-ye-cloud/dsh-auto-resend#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xing-ye-cloud/dsh-auto-resend.git"
+  },
+  "bugs": {
+    "url": "https://github.com/xing-ye-cloud/dsh-auto-resend/issues"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test test/index.test.mjs"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/schemastery": "^3.19.0"
+  },
+  "devDependencies": {
+    "@deepseek-ai/schemastery": "^3.19.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "compatibility": {
+      "dshReleases": {
+        "0.2.2-alpha.2": "compatible",
+        "0.2.2-rc.1": "compatible"
+      }
+    }
+  }
+}

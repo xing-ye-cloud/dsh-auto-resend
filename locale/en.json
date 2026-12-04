@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Auto resend",
+    "description": "Re-sends the request automatically after a model request failure, capped by attempts and a cooldown."
+  }
+}
